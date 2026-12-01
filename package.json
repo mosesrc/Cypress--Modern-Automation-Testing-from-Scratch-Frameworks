@@ -1,0 +1,24 @@
+{
+  "name": "cypress--modern-automation-testing-from-scratch-frameworks",
+  "version": "1.0.0",
+  "description": "Cypress Tutorial - https://digitalu.udemy.com/course-dashboard-redirect/?course_id=2470214",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mosesrc/Cypress--Modern-Automation-Testing-from-Scratch-Frameworks.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mosesrc/Cypress--Modern-Automation-Testing-from-Scratch-Frameworks/issues"
+  },
+  "homepage": "https://github.com/mosesrc/Cypress--Modern-Automation-Testing-from-Scratch-Frameworks#readme",
+  "dependencies": {
+    "cypress": "^16.4.0"
+  }
+}
