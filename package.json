@@ -20,5 +20,8 @@
   "homepage": "https://github.com/mosesrc/Cypress--Modern-Automation-Testing-from-Scratch-Frameworks#readme",
   "dependencies": {
     "cypress": "^16.4.0"
+  },
+  "devDependencies": {
+    "cypress-iframe": "^1.0.1"
   }
 }
