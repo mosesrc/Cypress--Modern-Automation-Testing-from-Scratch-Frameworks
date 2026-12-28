@@ -23,3 +23,9 @@
 //
 // -- This will overwrite an existing command --
 // Cypress.Commands.overwrite('visit', (originalFn, url, options) => { ... })
+
+Cypress.Commands.add('submitFormDetails', (input) => {
+    cy.get('#country').type(input);
+    cy.contains('.suggestions ul li a', input, { timeout: 10000 }).click();
+    cy.get('.ng-untouched > .btn-success').click();
+})
