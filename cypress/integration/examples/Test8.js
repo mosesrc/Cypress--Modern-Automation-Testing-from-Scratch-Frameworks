@@ -6,8 +6,7 @@ describe('Cypress Framework Part 1', () => {
     });
 
     it('Cypress Filter Method\nParsing Output Strings and apply JS logic with promise', () => {
-
-        cy.visit('https://rahulshettyacademy.com/loginpagePractise/');
+        cy.visit('/loginpagePractise/');
 
         cy.get('@users').then(users => {
             const { username, password } = users[1];
