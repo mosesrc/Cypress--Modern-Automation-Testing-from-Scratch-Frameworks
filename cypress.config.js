@@ -1,9 +1,16 @@
 const { defineConfig } = require("cypress");
+// const browserify = require("@cypress/browserify-preprocessor");
+// const { addCucumberPreprocessorPlugin, } = require("@badeball/cypress-cucumber-preprocessor");
+// const { preprendTransformerToOptions } = require("@badeball/cypress-cucumber-preprocessor/browserify");
 
 module.exports = defineConfig({
+  projectId: "tkw7jb",
   defaultCommandTimeout: 6000,
   chromeWebSecurity: false,
   env: {},
+  retries: {
+    runMode: 1,
+  },
   reporter: 'cypress-mochawesome-reporter',
   e2e: {
     setupNodeEvents(on, config) {
