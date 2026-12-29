@@ -5,12 +5,15 @@ const { defineConfig } = require("cypress");
 
 module.exports = defineConfig({
   projectId: "tkw7jb",
+  manageBrowserMemory: true,
+  numTestsKeptInMemory: 5,
   defaultCommandTimeout: 6000,
   chromeWebSecurity: false,
   env: {},
   retries: {
     runMode: 1,
   },
+  video: true,
   reporter: 'cypress-mochawesome-reporter',
   e2e: {
     setupNodeEvents(on, config) {
