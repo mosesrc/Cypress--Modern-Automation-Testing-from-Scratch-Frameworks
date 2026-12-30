@@ -33,6 +33,7 @@ module.exports = defineConfig({
     baseUrl: 'https://rahulshettyacademy.com',
     specPattern: [
       "cypress/integration/examples/*.js",
+      "cypress/integration/api/*.js",
       "cypress/**/*.feature"
     ],
     screenshotsFolder: 'cypress/failures/screenshots'
