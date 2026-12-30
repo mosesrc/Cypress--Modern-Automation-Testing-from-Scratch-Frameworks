@@ -11,6 +11,12 @@
     "GreenKartTest": "npx cypress run --spec \"cypress/integration/GreenKart/*\"",
     "SmokeTest": "npx cypress run --spec \"cypress/integration/GreenKart/Test1.js\""
   },
+  "cypress-cucumber-preprocessor": {
+    "json": {
+      "enabled": true,
+      "output": "cypress/cucumberReports/results.json"
+    }
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/mosesrc/Cypress--Modern-Automation-Testing-from-Scratch-Frameworks.git"
@@ -27,7 +33,12 @@
     "cypress": "^16.4.0"
   },
   "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^28.0.1",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8",
+    "@cypress/browserify-preprocessor": "^3.0.2",
     "cypress-iframe": "^1.0.1",
-    "cypress-mochawesome-reporter": "^5.0.0"
+    "cypress-mochawesome-reporter": "^5.0.0",
+    "esbuild": "^0.28.2",
+    "multiple-cucumber-html-reporter": "^4.8.0"
   }
 }
